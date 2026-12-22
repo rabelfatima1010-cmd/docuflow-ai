@@ -205,3 +205,13 @@ The public demo is protected by an access code and daily limits. For a real clie
 - Add user accounts (login per person) instead of one shared access code, so each client sees only their own documents.
 - Use Postgres and persistent file storage instead of SQLite on a temporary disk, plus `REDIS_URL` with workers (Docker Compose does both).
 - Decide on file retention for clients' documents, and keep `.env` out of git.
+
+## Author
+
+**Rabel Fatima** · AI Engineer (AI Agents, RAG & Automation)
+
+[Portfolio](https://rabel-fatima.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rabelfatima/) · [GitHub](https://github.com/rabelfatima1010-cmd)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
